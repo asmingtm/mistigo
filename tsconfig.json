@@ -19,7 +19,10 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@consts": ["./src/consts/"],
+      "@models": ["./src/models/"],
+      "@schemas": ["./src/schemas/"],
     }
   },
   "include": [
